@@ -46,11 +46,7 @@ https://docs.github.com/zh/get-started/writing-on-github/getting-started-with-wr
  https://docs.github.com/en/pages
 
 纯 README 锚点跳转（无侧边栏，但所有访客可跳转）
-
-· GitHub 自动生成标题锚点的说明（Markdown 标题即锚点）：
-    https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links
-
-
+    
 *
 
 ## bot 机器人
