@@ -12,6 +12,12 @@
 
 ---
 
+## bot 机器人
+*
+https://github.com/unmev/douyin-auto-fire
+*
+
+
 ## 🧠 自动滚动与智能翻页
 *与阅读器、沉浸式网页、轮播图、分页器相关的优秀开源项目。*
 
