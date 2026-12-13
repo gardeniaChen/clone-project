@@ -16,22 +16,27 @@ GitHub Wiki 侧边栏（原生方案，所有访客可见）
 
 · GitHub 官方 Wiki 侧边栏说明：
     https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
-· GitHub Wiki 页面编辑总览：
+· GitHub Wiki 
+
+·页面编辑总览：
     https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
 
 独立文档站 + 侧边栏（托管到 GitHub Pages，所有访客可见）
 
 · Docsify（最轻量，loadSidebar: true 自动侧边栏）：
     https://github.com/docsifyjs/docsify
-    官网：https://docsify.js.org
+    
+官网：https://docsify.js.org
 · Rspress（自动导航/侧边栏，配置清晰）：
-    https://github.com/web-infra-dev/rspress
-    官网：https://rspress.dev
+   https://github.com/web-infra-dev/rspress
+    
+官网：https://rspress.dev
 · VitePress（Vue 官方推荐，替代 VuePress）：
     https://github.com/vuejs/vitepress
-    官网：https://vitepress.dev
+    
+官网：https://vitepress.dev
 · GitHub Pages 官方文档：
-    https://docs.github.com/en/pages
+ https://docs.github.com/en/pages
 
 纯 README 锚点跳转（无侧边栏，但所有访客可跳转）
 
