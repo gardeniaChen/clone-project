@@ -14,6 +14,11 @@
 ## 侧边栏，标题段落互链
 GitHub Wiki 侧边栏（原生方案，所有访客可见）
 
+--- 
+
+· GitHub 官方 doc 文档
+https://docs.github.com/zh/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links
+
 · GitHub 官方 Wiki 侧边栏说明：
     https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
 · GitHub Wiki 
