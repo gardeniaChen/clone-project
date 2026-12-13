@@ -14,7 +14,10 @@
 
 ## bot 机器人
 *
-https://github.com/unmev/douyin-auto-fire
+https://github.com/unmev/douyin-auto-fire*
+
+*
+另一个活跃分支（halfwaystudent 版，支持多账号与 Web 控制台）：https://github.com/halfwaystudent/douyin-sparkflow
 *
 
 
