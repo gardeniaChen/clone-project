@@ -100,9 +100,8 @@ https://github.com/unmev/douyin-auto-fire*
 
 ## 个人服务器选择配置
 --
-<summary><b>🌐 1. 网络层：定位限制突破与全链路防泄露</b> (点击展开)</summary>
 本项目在架构设计上参考了以下 GitHub 开源项目。建议优先查看与“Cloudflare Workers + D1/KV + 百度网盘”组合重合度较高的项目。
-<summary><b>有的，而且你的思路和社区里一些已经很成熟的开源项目方向高度一致。GitHub上确实有不少项目在解决你设想的“Cloudflare Workers + 百度网盘 + D1/KV”这套组合拳中的不同环节，可以直接参考甚至复用。
+</details><summary><b>有的，而且你的思路和社区里一些已经很成熟的开源项目方向高度一致。GitHub上确实有不少项目在解决你设想的“Cloudflare Workers + 百度网盘 + D1/KV”这套组合拳中的不同环节，可以直接参考甚至复用。
 
 🎯 优先参考：与你的架构高度重合
 
@@ -129,7 +128,7 @@ https://github.com/unmev/douyin-auto-fire*
 · 数据库与界面：借鉴 CList 的 D1 表结构设计和 Web UI 逻辑。
 · 未来扩展：研究 OpenList-Worker 的存储驱动架构，为接入更多存储源留好接口。
 
-你之前担心的 Obsidian 同步场景，社区里也有现成的插件（如 obsidian-baidu-netdisk-sync）实现了基于百度网盘的加密同步，验证了这条路在个人工具场景下的可行性。</b> (点击展开)</summary>
+你之前担心的 Obsidian 同步场景，社区里也有现成的插件（如 obsidian-baidu-netdisk-sync）实现了基于百度网盘的加密同步，验证了这条路在个人工具场景下的可行性。</b> (点击展开)</summary></details>
 
 ### 核心参考项目
 
