@@ -101,7 +101,7 @@ https://github.com/unmev/douyin-auto-fire*
 ## 个人服务器选择配置
 --
 本项目在架构设计上参考了以下 GitHub 开源项目。建议优先查看与“Cloudflare Workers + D1/KV + 百度网盘”组合重合度较高的项目。
-</details><summary><b>有的，而且你的思路和社区里一些已经很成熟的开源项目方向高度一致。GitHub上确实有不少项目在解决你设想的“Cloudflare Workers + 百度网盘 + D1/KV”这套组合拳中的不同环节，可以直接参考甚至复用。
+<details><summary><b>有的，而且你的思路和社区里一些已经很成熟的开源项目方向高度一致。GitHub上确实有不少项目在解决你设想的“Cloudflare Workers + 百度网盘 + D1/KV”这套组合拳中的不同环节，可以直接参考甚至复用。
 
 🎯 优先参考：与你的架构高度重合
 
