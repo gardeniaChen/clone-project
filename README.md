@@ -6,7 +6,7 @@
 
 ## 📖 目录
 [个人项目](#个人项目)
-- [🧠 自动滚动与智能翻页](#-自动滚动与智能翻页)
+[🧠 自动滚动与智能翻页](#-自动滚动与智能翻页)
   
 - [🔄 Gitee 与 GitHub 协同工具](#-gitee-与-github-协同工具)
 - [🏗️ 优秀项目模板与架构](#️-优秀项目模板与架构)
@@ -142,7 +142,7 @@ https://github.com/unmev/douyin-auto-fire*
 | **百度网盘 MCP Server** | 百度网盘官方 MCP Server，涵盖用户信息、文件上传下载、搜索、管理等核心 API，适合作为 Worker 对接百度 API 的参考实现。 | [baidu-netdisk/mcp](https://github.com/baidu-netdisk/mcp) |
 
 ### 其他相关项目
-
+<details><summary><b>
 | 项目 | 说明 | 链接 |
 |---|---|---|
 | **Obsidian 百度网盘同步插件（minLaoGe）** | 高可靠双向同步，支持事务原子性、3-Way 冲突保护和端到端加密。 | [minLaoGe/obsidian-baidu-netdisk-sync](https://github.com/minLaoGe/obsidian-baidu-netdisk-sync) |
@@ -156,6 +156,8 @@ https://github.com/unmev/douyin-auto-fire*
 - 对接百度 OAuth 与文件 API 时，可参考 **百度网盘 MCP Server** 和 **PicMan** 的实现思路。
 - 多设备文件同步场景可参考 **Obsidian 百度网盘同步插件** 的冲突处理与加密设计。
 - 第三方项目请自行审查其许可证、安全性与维护状态，再决定是否复用代码。
+</b>点击展开</summary>
+</details>
 [⬆️ 返回目录](#-目录)
 ---
 *📝 备注：点击上方名称即可跳转到对应的 GitHub/Gitee 仓库。*
