@@ -144,12 +144,14 @@ https://github.com/unmev/douyin-auto-fire*
 ### 其他相关项目
 <details>
   <summary><b>点击展开</b></summary>
+  
 | 项目 | 说明 | 链接 |
 |---|---|---|
 | **Obsidian 百度网盘同步插件（minLaoGe）** | 高可靠双向同步，支持事务原子性、3-Way 冲突保护和端到端加密。 | [minLaoGe/obsidian-baidu-netdisk-sync](https://github.com/minLaoGe/obsidian-baidu-netdisk-sync) |
 | **Obsidian 百度网盘同步插件（owl234）** | Obsidian 社区插件列表收录的同步插件。 | [owl234/obsidian-baidu-netdisk-sync](https://github.com/owl234/obsidian-baidu-netdisk-sync) |
 | **PanClone** | 百度网盘第三方客户端实现，可作为文件上传、下载、复制、移动、分享等操作的补充参考。 | [dormantxxy/PanClone](https://github.com/dormantxxy/PanClone) |
 | **PicMan（介绍文章）** | 百度网盘 + Cloudflare Workers 的图床/文件管理器，验证了“Worker ↔ 百度 API”核心链路。未直接检索到 GitHub 仓库，可在 `locdd.com` 搜索 “PicMan 百度网盘 Cloudflare Workers” 查阅。 | 介绍文章搜索关键词：`PicMan 百度网盘 Cloudflare Workers` |
+  
 ## 使用建议
 - 优先参考 **CList** 和 **OpenList-Worker**，它们与本项目“Worker 做公网入口、D1 管元数据、百度网盘管文件”的分层设计重合度最高。
 - 对接百度 OAuth 与文件 API 时，可参考 **百度网盘 MCP Server** 和 **PicMan** 的实现思路。
